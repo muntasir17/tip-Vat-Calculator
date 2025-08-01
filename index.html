@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tip & vat Calculator</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link href="./output.css" rel="stylesheet">
+</head>
+<body class="m-0 p-0">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+body {
+font-family: "Poppins", sans-serif;
+}
+.input-no-spinner::-webkit-outer-spin-button,
+.input-no-spinner::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+</style>
+<!-- npx @tailwindcss/cli -i ./src/input.css -o ./src/output.css --watch -->
+<br>
+<div class="conta w-[380px] block mx-auto rounded-[10px] h-[259px] p-6 shadow-lg bg-gradient-to-br from-[#e0f7fa] via-[#f1f8e9] to-[#fffde7]">
+    <h1 class="text-center text-[20px] font-semibold text-gray-700 mb-4">Calculate Your Food Bill</h1>
+    <div class="flex items-center space-x-2">
+        <input type="number" class="inp1 input-no-spinner border border-gray-300 rounded px-3 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400 w-full" placeholder="Enter Food Amount">
+        <button class="btn bg-blue-600 text-white px-4 py-2 rounded hover:bg-blue-700 transition duration-300 cursor-pointer">Submit</button>
+    </div>
+    <h1 class="TotalBill text-center text-gray-700 text-[17px] font-medium pt-[10px]"></h1>
+    <h1 class="tip text-center text-gray-700 text-[17px] font-medium"></h1>
+    <h1 class="vat text-center text-gray-700 text-[17px] font-medium"></h1>
+    <h1 class="final text-center text-gray-700 text-[17px] font-medium"></h1>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+<script src="https://unpkg.com/scrollreveal"></script>
+    <script src="script.js"></script>
+</body>
+</html>
